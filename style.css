@@ -1,0 +1,35 @@
+.head1{
+color: red;
+}
+.head2{
+color: greenyellow;
+}
+.head3{
+color: red;
+}
+.letters{
+    letter-spacing: 5px;
+    color: brown;
+    font-size: large;
+}
+.sizecol{
+    font-size: x-large;
+    color: brown;
+}
+.small{
+    font-size: x-small;
+    color: brown;
+}
+.medium{
+    font-size: medium;
+    color: brown;
+}
+a{
+    color: brown;
+    text-decoration: none;
+    
+}
+ol li{
+   margin-top: 12px;
+padding-top: 2px;
+}
